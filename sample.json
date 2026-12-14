@@ -924,6 +924,20 @@
         "イベント紹介": "医学論文のAIまとめ→医師が軽く付け足し・修正→VRChatのイベントで議論しながら修正されます。\r\nhttps://note.com/hozukiroy/m/mef4485e8350c"
     },
     {
+        "ジャンル": "技術系",
+        "曜日": "その他",
+        "イベント名": "VRChat.any",
+        "開始時刻": "22:00",
+        "開催周期": "不定期",
+        "主催・副主催": "honahuku",
+        "Join先": "https://x.com/honahuku_vrc",
+        "Discord": "",
+        "Twitter": "https://x.com/vrchatany",
+        "ハッシュタグ": "#vrchat_any",
+        "ポスター": "https://data.vrc-ta-hub.com/poster/112/b3c15a48ade8.png",
+        "イベント紹介": ""
+    },
+    {
         "ジャンル": "学術系",
         "曜日": "その他",
         "イベント名": "VRChat博士集会",
@@ -1013,7 +1027,7 @@
         "イベント名": "分散システム集会",
         "開始時刻": "21:00",
         "開催周期": "月1",
-        "主催・副主催": "honahuku, bootjp",
+        "主催・副主催": "bootjp",
         "Join先": "https://vrchat.com/home/group/grp_9fea14e3-7903-476e-a5b9-4cab7e5adc43",
         "Discord": "https://t.co/DiVOz58oZO",
         "Twitter": "https://x.com/distributesys",
