@@ -548,6 +548,20 @@
     {
         "ジャンル": "技術系",
         "曜日": "木曜日",
+        "イベント名": "VRChat.any",
+        "開始時刻": "21:00",
+        "開催周期": "単発",
+        "主催・副主催": "@honahuku, @ni_rilana",
+        "Join先": "https://vrchat.com/home/group/grp_15a47239-3bfd-4d05-8f96-e84e74a996a1",
+        "Discord": "",
+        "Twitter": "https://x.com/vrchatany",
+        "ハッシュタグ": "#vrchat_any",
+        "ポスター": "https://data.vrc-ta-hub.com/poster/112/b3c15a48ade8.png",
+        "イベント紹介": "準備中.....\r\n\r\nVRChat.any は VRChat 近辺在住の技術者コミュニティです\r\nVRChat で ․any な話をしましょう～～！！"
+    },
+    {
+        "ジャンル": "技術系",
+        "曜日": "木曜日",
         "イベント名": "データサイエンティスト集会",
         "開始時刻": "21:00",
         "開催周期": "隔週(グループB)",
@@ -679,7 +693,7 @@
         "開催周期": "毎月第1金曜日",
         "主催・副主催": "MisohitoNakai",
         "Join先": "https://vrchat.com/home/group/grp_550cf370-c27b-4835-b07e-de919b0c03e1",
-        "Discord": "https://discord.gg/7BSnUpwu7b",
+        "Discord": "https://fluxer.gg/SoHCkH6J",
         "Twitter": "https://x.com/XENMVR",
         "ハッシュタグ": "#VRC微分音集会",
         "ポスター": "https://data.vrc-ta-hub.com/poster/53/e014a7915abb.jpeg",
@@ -710,7 +724,7 @@
         "Discord": "https://t.co/iFtn8J3ylx",
         "Twitter": "https://x.com/vsp_vrc",
         "ハッシュタグ": "#天文仮想研究所",
-        "ポスター": "https://data.vrc-ta-hub.com/poster/114/7ca4f61d73fd.png",
+        "ポスター": "https://data.vrc-ta-hub.com/poster/114/24956a93a371.jpeg",
         "イベント紹介": "天文・宇宙好きが集まる定期イベントです。初参加・聞くだけ・見るだけOK！\r\n最新の天文トピックや宇宙開発について議論したり、創作物を紹介したりしませんか。\r\n途中参加/退出可です。どなたでもお気軽にお越しください。\r\n\r\n<主催団体：天文仮想研究所とは>\r\nVR空間で活動する宇宙同好会（任意団体・社会人サークル）です。\r\nバーチャルリアリティ技術を用いて天文学や宇宙開発等に関する活動を行い、\r\n参加者の興味・関心を高めるとともに、天文学や宇宙開発を楽しむことを目的としています。\r\n2019年に創立し、現在は「VR宇宙博物館コスモリア」の企画制作など、\r\n「天文宇宙xソーシャルVR」をテーマに研究/創作/イベントを行っています。\r\n\r\n公式Web:  https://virtualspaceprogram.org/"
     },
     {
@@ -950,20 +964,6 @@
         "ハッシュタグ": "#MEDJS",
         "ポスター": null,
         "イベント紹介": "医学論文のAIまとめ→医師が軽く付け足し・修正→VRChatのイベントで議論しながら修正されます。\r\nhttps://note.com/hozukiroy/m/mef4485e8350c"
-    },
-    {
-        "ジャンル": "技術系",
-        "曜日": "その他",
-        "イベント名": "VRChat.any",
-        "開始時刻": "22:00",
-        "開催周期": "不定期",
-        "主催・副主催": "@honahuku, @ni_rilana",
-        "Join先": "https://vrchat.com/home/group/grp_15a47239-3bfd-4d05-8f96-e84e74a996a1",
-        "Discord": "",
-        "Twitter": "https://x.com/vrchatany",
-        "ハッシュタグ": "#vrchat_any",
-        "ポスター": "https://data.vrc-ta-hub.com/poster/112/b3c15a48ade8.png",
-        "イベント紹介": "準備中.....\r\n\r\nVRChat.any は VRChat 近辺在住の技術者コミュニティです\r\nVRChat で ․any な話をしましょう～～！！"
     },
     {
         "ジャンル": "学術系",
